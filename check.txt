@@ -1,0 +1,4 @@
+Two-site erasure: 4096 inputs and stacks, 2844 applicable subsets
+Generator identity on 3 sites: 64 states
+Generator identity on 5 sites: 1024 states
+Likelihood ratio, reversibility and interval determinants: odd lengths 3 to 21
