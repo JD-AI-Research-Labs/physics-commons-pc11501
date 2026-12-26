@@ -1,0 +1,4 @@
+Harmonic weights and endpoint loss 325
+Reservation and legal replay checks 31250
+Of these, checks of the size bound at threshold 1/2 27570
+Long dense sleeping stretch detected
